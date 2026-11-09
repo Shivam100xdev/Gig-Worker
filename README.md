@@ -102,7 +102,7 @@ GET  /api/reviews                   POST /api/reviews
 GET  /api/faqs
 ```
 
-## Tax computation & compliance notes
+## Tax computation & compliance 
 
 - `frontend/src/lib/taxEngine.ts` keeps a **live slab-based estimate**
   (FY 2025-26, both regimes, 87A rebate) for instant feedback while typing.
