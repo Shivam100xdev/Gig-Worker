@@ -110,5 +110,3 @@ GET  /api/faqs
   (`backend/src/lib/taxConstants.ts`) and refuses to file without name, PAN,
   ≥1 entry, and receipts confirmed for every paid TDS entry.
 - GST advisory at ₹20L aggregate services turnover is a nudge, not advice.
-- Presumptive taxation (44ADA) and Chapter VI-A deductions are out of scope
-  for the estimator, the exported JSON gives a CA everything needed.
