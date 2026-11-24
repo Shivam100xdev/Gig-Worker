@@ -109,4 +109,3 @@ GET  /api/faqs
 - The **backend recomputes authoritatively** from Postgres at filing time
   (`backend/src/lib/taxConstants.ts`) and refuses to file without name, PAN,
   ≥1 entry, and receipts confirmed for every paid TDS entry.
-- GST advisory at ₹20L aggregate services turnover is a nudge, not advice.
