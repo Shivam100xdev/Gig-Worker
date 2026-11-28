@@ -1,7 +1,7 @@
 # Gig — Income & ITR Assistant for Gig Workers
 
 One ledger for everything a gig worker earns across platforms (Swiggy, Ola,
-Upwork, Fiverr…), with live tax estimates, bank-statement OCR import, a GST
+Upwork, Fiverr), with live tax estimates, bank-statement OCR import, a GST
 desk wired to IRIS IRP, Google-Calendar deadline reminders, a Gemini AI
 assistant, mobile-OTP login — and an ITR filing flow at the end of it.
 
