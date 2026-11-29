@@ -32,3 +32,18 @@ lerna-debug.log*
 databases/postgres/data/
 
 .freebuff/
+
+# Development logs
+*.log
+*.pid
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Dependencies and build files
+node_modules/
+dist/
+build/
+coverage/
