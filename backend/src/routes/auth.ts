@@ -18,7 +18,7 @@ router.get("/callback", async (req:Request, res:Response) => {
   if(!code) return res.status(400).json({message: "Missing Code"});
 
   await getCode(code as string);
-  res.status(200).json({message: "Logged In successfully. 🥰"});
+  res.status(200).json({message: "Logged In successfully. "});
 })
 const requestSchema = z.object({
   mobile: z.string().min(10).max(15),
